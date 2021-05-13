@@ -25,4 +25,4 @@
 ![Suspendium Sword](https://user-images.githubusercontent.com/54233412/92327813-2ab77d80-f011-11ea-8748-b1a5064a28e9.png)
 ![Lighthouse Item](https://user-images.githubusercontent.com/54233412/92327793-183d4400-f011-11ea-9397-287529a1644f.png)
 ![Observer Item](https://user-images.githubusercontent.com/54233412/92327799-1d01f800-f011-11ea-8d9d-a12673655bdf.png)
-
+![Floor Teleportation Terminal Block](https://user-images.githubusercontent.com/54233412/118060890-ab6d0d00-b348-11eb-8cef-9feec53a6986.png)
